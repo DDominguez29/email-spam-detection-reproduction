@@ -1,0 +1,49 @@
+{
+  "raw_rows": 5728,
+  "raw_class_counts": {
+    "0": 4360,
+    "1": 1368
+  },
+  "invalid_rows": 0,
+  "exact_duplicates_removed": 33,
+  "exact_deduplicated_rows": 5695,
+  "final_rows": 5504,
+  "final_class_counts": {
+    "0": 4138,
+    "1": 1366
+  },
+  "removal_reasons": {
+    "cleaned_duplicate": 191,
+    "exact_duplicate": 33
+  },
+  "train_rows": 4403,
+  "test_rows": 1101,
+  "train_class_counts": {
+    "0": 3310,
+    "1": 1093
+  },
+  "test_class_counts": {
+    "0": 828,
+    "1": 273
+  },
+  "vocabulary_size": 29978,
+  "train_nnz": 383337,
+  "test_nnz": 95227,
+  "train_zero_vectors": 0,
+  "test_zero_vectors": 0,
+  "seed": 42,
+  "test_fraction": 0.2,
+  "stratified": true,
+  "binary_counts": false,
+  "raw_sha256": "a5d0d75d15d370ef2dd3229b30204b18deab6d3fd249206e89a2c58f901bcc77",
+  "stopwords_sha256": "f6d005956f407dbc6ea32e5ff0c7e8e6f71488d3239b9023efdc7fc139d6375b",
+  "python": "3.14.0",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  }
+}

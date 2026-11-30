@@ -1,0 +1,9 @@
+{
+  "cleaning_edge_cases": true,
+  "unseen_tokens_excluded": true,
+  "count_not_binary": true,
+  "train_saved_artifact_alignment": true,
+  "test_saved_artifact_alignment": true,
+  "no_cleaned_text_overlap": true,
+  "split_reproducible": true
+}
