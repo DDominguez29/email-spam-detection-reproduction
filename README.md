@@ -5,7 +5,7 @@ The team reproduces the six classifiers in *Evaluating the Effectiveness of Mach
 ## Project contributions
 
 - **Member 1** prepared the [shared dataset and preprocessing pipeline](member1_handoff/DATASET.md).
-- **Member 2** reproduced Naive Bayes, logistic regression, and SVM and tested a TF-IDF extension. The plan, results, and report links are below.
+- **Member 2** reproduced Naive Bayes, logistic regression, and SVM and tested a TF-IDF extension. The plan and results are below.
 - **Member 3** reproduced KNN, decision tree, and random forest and tested expanded configurations. [Member 3 methods, results, and run commands](member3/README.md) · [Member 3 report excerpt](reports/member3_report_excerpt.md)
 
 ## Member 2 Experiment Plan
@@ -25,28 +25,3 @@ The team reproduces the six classifiers in *Evaluating the Effectiveness of Mach
 | Logistic regression, TF-IDF | — | 99.09% | 99.55% | 3 | 2 |
 
 On the 1,101 shared test emails, TF-IDF reduced logistic regression's errors from nine to five. The paper used 5,695 emails after deduplication, compared with 5,504 in the team's cleaned dataset. Its rounded scores provide a reference across the two splits. [Paper, Table 2](https://doi.org/10.1016/j.procs.2021.06.056) · [Full comparison](results/member2/comparison.csv)
-
-## Run the Member 2 Experiment
-
-From the repository root with Python 3.14, install the versions in Member 1's handoff and run the training module.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r member1_handoff/requirements.txt
-.\.venv\Scripts\python.exe -m member2.train
-```
-
-The training module defaults to `results/member2`. To reproduce the included run, pass a fresh output directory.
-
-```powershell
-.\.venv\Scripts\python.exe -m member2.train --output results/member2-rerun
-```
-
-`--jobs` controls the number of simultaneous cross-validation fits. Training requires the shared split CSVs and matching label and row ID arrays. In this workspace the complete 26-file handoff is at `member1_handoff/` and matches the supplied copy byte for byte. If moving the code to another computer, copy the data and artifacts from the original handoff into the same locations. [Dataset details](member1_handoff/DATASET.md)
-
-## Member 2 Deliverables
-
-- [Proposed Methods and Algorithms](reports/proposed_methods_and_algorithms.md) is the draft for the group report.
-- [Training module](member2/train.py) fits the three baselines and the TF-IDF extension. Each fitted model includes the raw-text preprocessing steps.
-- [Paper and test-set comparison](results/member2/comparison.csv) includes accuracy, spam precision, recall, F1, ROC AUC, and local confusion counts. [Run details](results/member2/run.json) record the input hashes, software versions, and all validation-fold scores.
-- The local run directory also contains `models/*.joblib` and `predictions.csv`. Predictions are keyed by Member 1's original row IDs and contain labels and scores. Use the matching environment to load the fitted pipelines.
