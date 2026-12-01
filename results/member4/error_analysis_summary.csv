@@ -1,0 +1,3 @@
+model,false_negatives,false_positives,total_errors
+logistic_regression_tfidf,2,3,5
+naive_bayes_tfidf,119,0,119

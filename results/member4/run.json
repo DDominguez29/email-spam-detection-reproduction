@@ -1,0 +1,60 @@
+{
+  "project_role": "Member 4 - TF-IDF improvement and evaluation",
+  "positive_class": 1,
+  "label_mapping": {
+    "ham": 0,
+    "spam": 1
+  },
+  "tfidf_method": "Member 1 cleaning and CountVectorizer inside each CV fold, followed by sklearn TfidfTransformer",
+  "cv": {
+    "folds": 5,
+    "stratified": true,
+    "shuffle": true,
+    "seed": 42,
+    "selection_metric": "spam_f1"
+  },
+  "shared_split": {
+    "train_rows": 4403,
+    "test_rows": 1101,
+    "train_csv_sha256": "93dc42c0138b3816bc2d1229cc58aa8f637e176ac1184759458b0dbc604f6c03",
+    "test_csv_sha256": "df60f6a887a7c28ba850a2ff3165ac4d5c8c3cad2f23da1644906f930212d5e4"
+  },
+  "models": {
+    "naive_bayes_tfidf": {
+      "representation": "CountVectorizer features transformed with TF-IDF",
+      "selected_parameters": {
+        "member4_classifier__alpha": 1.0
+      },
+      "mean_cv_spam_f1": 0.7374753169017116,
+      "fold_spam_f1": [
+        0.7002967359050445,
+        0.7413793103448276,
+        0.7556818181818182,
+        0.7648725212464589,
+        0.7251461988304093
+      ],
+      "parameter_selection": "Fixed alpha=1.0, matching Member 2's Naive Bayes setup"
+    },
+    "logistic_regression_tfidf": {
+      "representation": "CountVectorizer features transformed with TF-IDF",
+      "selected_parameters": {
+        "classifier__C": 1000.0,
+        "classifier__l1_ratio": 0.0
+      },
+      "mean_cv_spam_f1": 0.9829054032091216,
+      "parameter_selection": "Reused Member 2's completed five-fold GridSearchCV result; refitted on the shared training split",
+      "source_run": "results/member2/run.json"
+    }
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "threadpoolctl": "3.8.0"
+  },
+  "note": "CountVectorizer baseline metrics are read from Member 2's existing comparison.csv; those files are not modified."
+}

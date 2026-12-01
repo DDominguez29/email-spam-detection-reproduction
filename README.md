@@ -7,6 +7,7 @@ The team reproduces the six classifiers in *Evaluating the Effectiveness of Mach
 - **Member 1** prepared the [shared dataset and preprocessing pipeline](member1_handoff/DATASET.md).
 - **Member 2** reproduced Naive Bayes, logistic regression, and SVM and tested a TF-IDF extension. The plan and results are below.
 - **Member 3** reproduced KNN, decision tree, and random forest and tested expanded configurations. [Member 3 methods, results, and run commands](member3/README.md) · [Member 3 report excerpt](reports/member3_report_excerpt.md)
+- **Member 4** evaluated TF-IDF extensions for Naive Bayes and logistic regression, compared them with the shared CountVectorizer baselines, and prepared error-analysis outputs. [Member 4 methods, results, and run commands](member4/README.md)
 
 ## Member 2 Experiment Plan
 

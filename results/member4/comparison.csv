@@ -1,0 +1,5 @@
+model,source,accuracy,spam_precision,spam_recall,spam_f1,roc_auc,true_negatives,false_positives,false_negatives,true_positives,representation,experiment
+naive_bayes,reproduction,0.99545867,0.99264706,0.98901099,0.99082569,0.99976111,826.00000000,2.00000000,3.00000000,270.00000000,CountVectorizer,Member 2 baseline
+logistic_regression,reproduction,0.99182561,0.97826087,0.98901099,0.98360656,0.99920812,822.00000000,6.00000000,3.00000000,270.00000000,CountVectorizer,Member 2 baseline
+naive_bayes,member4_tfidf,0.89191644,1.00000000,0.56410256,0.72131148,0.99763320,828.00000000,0.00000000,119.00000000,154.00000000,TF-IDF,Member 4 extension
+logistic_regression,member4_tfidf,0.99545867,0.98905109,0.99267399,0.99085923,0.99989825,825.00000000,3.00000000,2.00000000,271.00000000,TF-IDF,Member 4 extension
